@@ -1,0 +1,19 @@
+# Environments & Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Data Directories & Logs
+postgres_source_data/
+logs/
+*.log
+.idea/
+.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
